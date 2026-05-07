@@ -1,12 +1,12 @@
-# Predicción de Lluvias 🌧️
+# Predicción de Lluvias
 
 Este proyecto forma parte del curso **IBM Data Science Professional Certificate**. Se basa en un conjunto de datos proporcionado por IBM y ha sido modificado con fines de **práctica y demostración**.
 
-## 📌 Descripción
+## Descripción
 
 El objetivo de este proyecto es construir un modelo de machine learning que prediga si va a llover o no al día siguiente, a partir de variables meteorológicas. Este tipo de análisis es útil para la planificación agrícola, logística, protección civil y actividades cotidianas.
 
-## 🧠 Contenido del análisis
+## Contenido del análisis
 
 La notebook se divide en las siguientes secciones:
 
@@ -24,7 +24,7 @@ La notebook se divide en las siguientes secciones:
 7. **Comparación de modelos**  
 8. **Conclusiones**
 
-## 🧪 Herramientas y tecnologías
+## Herramientas y tecnologías
 
 - Python
 - Pandas
@@ -34,23 +34,23 @@ La notebook se divide en las siguientes secciones:
 - Seaborn
 - Jupyter Notebook
 
-## 📊 Métricas evaluadas
+## Métricas evaluadas
 
 - Accuracy  
 - F1-score  
 - Matriz de confusión  
 
-## 📁 Archivos incluidos
+## Archivos incluidos
 
 - `Rain_Prediction_IBM.ipynb`: Notebook con todo el análisis.
 - `README.md`: Este archivo.
 
-## 📌 Notas
+## Notas
 
 - El conjunto de datos ha sido modificado para fines educativos.  
 - El código incluye comentarios y secciones Markdown que explican el proceso paso a paso.
 
-## 📚 Créditos
+## Créditos
 
 Este proyecto es parte del **IBM Data Science Professional Certificate** en Coursera.
 
